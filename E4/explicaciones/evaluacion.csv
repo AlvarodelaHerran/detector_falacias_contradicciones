@@ -1,0 +1,121 @@
+id,modelo,veredicto,calidad,motivo
+fpo_0718,qwen,no,1,"fiel al texto, pero rechaza una falacia real"
+fpo_0713,qwen,si,2,señala que se apoya en la posición de otros países
+fpo_0803,qwen,si,2,señala la causa sin demostrar entre desvalorizar y romper el ascensor
+fpo_1934,qwen,si,2,señala el recurso a que la mayoría opina igual
+fpn_1844_a0,qwen,no,2,"no hay ataque a la persona, solo una afirmación sobre la independencia"
+fpo_1817,qwen,no,0,se contradice: dice que no hay conexión lógica y que por eso no encaja
+fpo_1805,qwen,si,2,"señala ""lo que molesta a todo el mundo"""
+fpo_1759,qwen,no,1,"fiel al texto, pero rechaza una falacia real"
+fpo_1845,qwen,no,0,no sabe qué es un hombre de paja
+fpo_0737,qwen,si,1,"ve el ataque a Sánchez, pero malinterpreta la frase que cita"
+fpo_0696,qwen,si,1,"ve el ataque a Feijóo, pero dice que no hay pruebas y el texto da la cita"
+fpo_1886,qwen,no,1,"fiel al texto, pero rechaza una falacia real"
+fpo_1936,qwen,si,0,dice que no hay datos de homicidios y el texto los da
+fpo_0717,qwen,si,1,"idea correcta (una sola salida), explicada de forma confusa"
+fpo_0777,qwen,si,2,señala las dos opciones presentadas como únicas
+fpo_0695,qwen,si,2,"señala el miedo en ""túnel del tiempo tenebroso"""
+fpo_0709,qwen,si,2,señala que se apoya en la presidenta de la Comisión
+fpo_0715,qwen,si,2,"señala el ""por eso"" entre ser limpio y aprobar impuestos"
+fpo_1788,qwen,no,1,"fiel al texto, pero rechaza una falacia real"
+fpo_1946,qwen,si,2,señala que se apoya en los tres gobiernos
+fpn_1777_d0,qwen,si,1,"explicación concreta, pero el texto está etiquetado sin falacia"
+fpo_1905,qwen,si,2,"señala ""ustedes, como yo, saben"""
+fpo_1938,qwen,si,0,no sabe qué es un hombre de paja
+fpo_1867,qwen,no,0,niega que se hable de la opinión de los españoles y el texto lo hace
+fpo_0753,qwen,no,0,se contradice: niega la causa y a la vez la describe
+fpn_0701_a0,qwen,no,2,"es una promesa, sin elementos emocionales"
+fpo_1941,qwen,no,0,no sabe qué es un hombre de paja
+fpo_0761,qwen,si,2,señala la preocupación por los hijos y el futuro
+fpo_0747,qwen,no,0,no sabe qué es un hombre de paja
+fpo_0787,qwen,si,2,señala la causa sin demostrar y propone otras posibles
+fpo_1793,qwen,no,1,"razona sobre la huelga, pero rechaza una falacia real"
+fpo_0720,qwen,si,1,"ve las dos opciones únicas, pero se inventa qué significa ERTE"
+fpo_0774,qwen,si,2,"señala la urgencia en ""no hay un planeta B"""
+fpn_0685_a1,qwen,no,0,acierta sin saber qué es un hombre de paja
+fpn_0776_d1,qwen,no,0,se inventa otra falacia (causalidad) en un texto sin falacia
+fpo_0726,qwen,sin_veredicto,0,"se inventa una ""falacia de la sorpresa"""
+fpn_1811_d0,qwen,si,1,"cita una frase concreta, pero el texto está etiquetado sin falacia"
+fpo_1758,qwen,si,1,definición genérica y copia del texto
+fpn_0791_a4,qwen,no,2,"no hay dos opciones excluyentes, solo datos"
+fpo_0814,qwen,si,2,"señala ""excusas, insultos y mentiras"" como ataque"
+fpo_1902,qwen,no,1,"fiel al texto, pero rechaza una falacia real"
+fpo_0776,qwen,si,2,"señala ""dejándose el alma"" y los aplausos"
+fpo_0775,qwen,no,1,"razona sobre las dos posturas, pero rechaza una falacia real"
+fpn_0786_a1,qwen,no,2,no hay relación causal entre dos hechos
+fpn_1896_d0,qwen,si,1,"señala un cambio de tema, pero el texto está etiquetado sin falacia"
+fpo_1821,qwen,si,2,señala el paso del dato a acusar de maquillar cifras
+fpo_1767,qwen,no,0,dice que no se menciona ninguna fuente y la fuente es Felipe González
+fpn_1803_a3,qwen,si,0,no explica por qué sería ad populum
+fpo_1814,qwen,si,0,malinterpreta la frase
+fpo_0788,qwen,no,0,no sabe qué es un hombre de paja
+fpo_1927,qwen,no,0,"niega la relación causal y el texto dice ""por eso"""
+fpo_0734,qwen,no,1,"reconoce la amenaza, pero rechaza una falacia real"
+fpo_1858,qwen,si,1,"señala ""todos sus votantes"", pero confunde de quién son los votantes"
+fpo_0778,qwen,si,1,"ve las dos opciones únicas, pero mezcla cuáles son"
+fpo_0807,qwen,si,2,"señala el ataque a Feijóo por ""vergüenza"""
+fpo_1835,qwen,si,2,señala una afirmación general sobre toda la sociedad catalana sin datos
+fpo_1951,qwen,si,2,"señala ""como muchos de ustedes"" sin respaldo"
+fpo_1833,qwen,si,2,"señala ""todos"" los socios sin comprobar cada uno"
+fpo_0725,qwen,si,1,"describe el contraste, pero no la deducción"
+fpo_1799,qwen,si,2,señala la generalización a todos los españoles sin datos
+fpo_0718,salamandra,no,0,"confunde el tipo (habla del tipo ""impuesto"")"
+fpo_0713,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_0803,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_1934,salamandra,sin_veredicto,0,dice que no se menciona a nadie y el texto menciona al barrio
+fpn_1844_a0,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_1817,salamandra,no,0,dice que no se habla de la ley trans y el texto lo hace
+fpo_1805,salamandra,no,0,"frase hecha: ""no tiene apoyo"""
+fpo_1759,salamandra,no,1,"menciona las banderas, pero rechaza una falacia real"
+fpo_1845,salamandra,no,0,"frase hecha, sin explicar el tipo"
+fpo_0737,salamandra,no,0,se inventa un enlace a una noticia
+fpo_0696,salamandra,no,0,no entiende a quién se acusa
+fpo_1886,salamandra,sin_veredicto,0,dice que no puede responder
+fpo_1936,salamandra,sin_veredicto,0,dice que no tiene acceso a internet
+fpo_0717,salamandra,no,0,"habla de causalidad, no de las opciones"
+fpo_0777,salamandra,no,0,niega que haya que elegir y el texto plantea una elección
+fpo_0695,salamandra,no,0,"frase hecha: ""no tiene apoyo"""
+fpo_0709,salamandra,no,0,lo niega sin explicar por qué
+fpo_0715,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_1788,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_1946,salamandra,no,0,"discute si el dato es verdad, no el tipo"
+fpn_1777_d0,salamandra,no,1,"ve la contradicción en las acciones, sin desarrollarla"
+fpo_1905,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_1938,salamandra,no,0,"frase hecha: ""no tiene apoyo"""
+fpo_1867,salamandra,no,0,"frase hecha: ""no tiene apoyo"""
+fpo_0753,salamandra,sin_veredicto,0,dice que no tiene internet ni es una inteligencia artificial
+fpn_0701_a0,salamandra,no,1,"no ve emoción, pero niega la promesa que hay en el texto"
+fpo_1941,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_0761,salamandra,no,0,"niega la emoción, que es evidente en el texto"
+fpo_0747,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_0787,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_1793,salamandra,no,0,"pide una fuente externa, no explica el tipo"
+fpo_0720,salamandra,no,0,solo dice que no tiene apoyo
+fpo_0774,salamandra,no,0,niega lo que dice el texto
+fpn_0685_a1,salamandra,no,0,dice que no hay ningún dato y el texto da uno
+fpn_0776_d1,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_0726,salamandra,no,0,lo niega sin explicar por qué
+fpn_1811_d0,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_1758,salamandra,no,0,no explica el tipo
+fpn_0791_a4,salamandra,no,1,"no ve contradicción entre opciones, explicado de forma vaga"
+fpo_0814,salamandra,no,0,"discute si el gobierno miente, no el tipo"
+fpo_1902,salamandra,no,0,"busca la palabra ""distracción"" en el texto"
+fpo_0776,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_0775,salamandra,no,0,"discute si las cosas están mal, no el tipo"
+fpn_0786_a1,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpn_1896_d0,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_1821,salamandra,sin_veredicto,0,dice que no se habla de desempleo y el texto lo hace
+fpo_1767,salamandra,no,0,se inventa que Felipe González nunca lo dijo
+fpn_1803_a3,salamandra,no,0,dice que no hay ningún dato y el texto habla del PIB
+fpo_1814,salamandra,no,0,"frase hecha: ""no tiene sustento"""
+fpo_0788,salamandra,no,0,solo dice que no tiene sustento
+fpo_1927,salamandra,no,0,"niega la relación y el texto dice ""por eso"""
+fpo_0734,salamandra,no,0,"frase hecha: ""no tiene apoyo"""
+fpo_1858,salamandra,sin_veredicto,0,dice que no tiene acceso a internet
+fpo_0778,salamandra,no,0,malinterpreta las dos opciones
+fpo_0807,salamandra,no,0,dice que no se nombra a nadie y el texto nombra a Feijóo
+fpo_1835,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_1951,salamandra,no,0,dice que no hay fragmento que analizar
+fpo_1833,salamandra,sin_veredicto,0,dice que no tiene acceso a internet
+fpo_0725,salamandra,no,0,"discute si las medidas son verdad, no el tipo"
+fpo_1799,salamandra,no,0,se contradice sobre los datos
